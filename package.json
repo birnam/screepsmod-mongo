@@ -12,6 +12,9 @@
     "standard": "17.1.2"
   },
   "screeps_mod": true,
+  "engines": {
+    "node": ">=20.19.0"
+  },
   "keywords": [
     "screeps",
     "mod"
@@ -23,7 +26,7 @@
     "express": "^4.21.2",
     "ini": "^1.3.8",
     "lodash": "^4.17.21",
-    "mongodb": "^3.7.4",
+    "mongodb": "^7.0.0",
     "q": "^1.5.1",
     "q-json-response": "^0.1.3",
     "redis": "^3.1.2"

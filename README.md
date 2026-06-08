@@ -9,7 +9,8 @@
 ## Requirements
 
 * screeps 4.0+
-* mongodb 2.6+
+* node 20.19+ (required by the mongodb 7.x driver)
+* mongodb 7.x (server 6.0–8.0 supported by the bundled driver)
 * redis 3.0.6+  For Windows installs, you can follow these steps: https://github.com/ServiceStack/redis-windows#option-3-running-microsofts-native-port-of-redis
 
 ## Installation
